@@ -19,7 +19,7 @@ and `planckpr4lensing` (PR4 lensing, `carronj/planck_PR4_lensing`, min_version 1
 
 ## Reproducing
 
-The general requirements are Python 3 with `numpy` and `matplotlib`. One must also install `cobaya, camb` and `getdist`. Planck likelihood data should be downloaded by Cobaya on the first run. Please note that 
+The general requirements are Python 3 with `numpy` and `matplotlib`. One must also install `cobaya`, `camb` and `getdist`. Planck likelihood data should be downloaded by Cobaya on the first run. Please note that 
 the exact package versions used in the original run were not recorded. The PR4 lensing package is the only recorded version constraint.
 
 ## Notes
